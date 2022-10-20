@@ -8,7 +8,7 @@ This is the documentation page for the etym_tree_python project.
 ### Classes
 * Project
 * Lexicon
-* Word
+* [Word](https://github.com/JonOfScience/etym_tree_python/wiki/Classes:-Word)
 
 ### Tests
 
