@@ -28,7 +28,7 @@ class Word{
 | "symbol_selection" | | None
 | "symbol_pattern_selected" | | None
 | "rules_applied" | | None
-| "in_language_word" | | None
+| "in_language_word" | str | None
 | "version_history" | | None
-| "has_been_modified_since_last_resolve" | | None
-| "has_modified_ancestor" | | None
+| "has_been_modified_since_last_resolve" | bool | None
+| "has_modified_ancestor" | bool | None
