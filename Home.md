@@ -6,9 +6,16 @@ This is the documentation page for the etym_tree_python project.
 ## Wiki Sections
 
 ### Classes
+
+#### Lexicon Classes
+
 * Project
 * Lexicon
 * [Word](https://github.com/JonOfScience/etym_tree_python/wiki/Classes:-Word)
+
+#### IO Classes
+
+* [IOService](https://github.com/JonOfScience/etym_tree_python/wiki/IOService-Class)
 
 ### Tests
 
