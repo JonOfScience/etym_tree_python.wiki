@@ -32,3 +32,4 @@ class SettingsIOService{
 | Label | Path | Description | Include? | Complete
 |-|-|-|-|-|
 | SIO-EXC-00 | Happy | Calls Open to write an expected string given an object | :heavy_check_mark: | :x:
+| SIO-EXC-01 | Happy | Calls Open to write an empty string given an empty object | :heavy_check_mark: | :x:
