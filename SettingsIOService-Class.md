@@ -26,3 +26,9 @@ class SettingsIOService{
 | Label | Path | Description | Include? | Complete
 |-|-|-|-|-|
 | SIO-IMC-00 | Happy | Returns a deserialised object from a valid filename | :heavy_check_mark: | :heavy_check_mark:
+
+### SettingsIOService - Export Config Tests - SIO-EXC
+
+| Label | Path | Description | Include? | Complete
+|-|-|-|-|-|
+| SIO-EXC-00 | Happy | Calls Open to write an expected string given an object | :heavy_check_mark: | :x:
