@@ -17,7 +17,7 @@ class IOService{
  +deserialise_stored(filename: str) None
 }
 ```
-## IOService Tests: IOS (./tests/test_io_service.py)
+## Tests: IOS (./tests/test_io_service.py)
 
 ### IOService - Instantiation Tests: IOS-IST
 
