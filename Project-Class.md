@@ -10,7 +10,7 @@ classDiagram
 class Project{
  +str name
  +str filename
- +list_lexicons() list(Lexicon)
+ +list_lexicons() list~Lexicon~
  +find_lexicon_by_id(identifier: str) Lexicon
  +store()
 }
