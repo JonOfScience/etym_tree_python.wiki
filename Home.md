@@ -9,7 +9,7 @@ This is the documentation page for the etym_tree_python project.
 
 #### Lexicon Classes
 
-* Project
+* [Project](https://github.com/JonOfScience/etym_tree_python/wiki/Project-Class)
 * Lexicon
 * [Word](https://github.com/JonOfScience/etym_tree_python/wiki/Classes:-Word)
 
