@@ -21,4 +21,7 @@ class Project{
 
 | Label | Path | Description | Include? | Complete
 |-|-|-|-|-|
-| PRJ-IST-00 | Happy | Instantiates empty | ✔️ | ❌ 
+| PRJ-IST-00 | Happy | Instantiates empty | ✔️ | ✔️
+| PRJ-IST-01 | Happy | Empty instantiation adds default name | ✔️ | ✔️
+| PRJ-IST-02 | Happy | Empty instantiation adds default output filename | ✔️ | ✔️
+| PRJ-IST-03 | Happy | Empty instantiation adds blank Lexicon | ✔️ | ✔️
