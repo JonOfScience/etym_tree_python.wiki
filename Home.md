@@ -16,7 +16,7 @@ This is the documentation page for the etym_tree_python project.
 #### Service Layer Classes
 
 * LexiconIOService
-* [SettingsIOService]
+* [SettingsIOService](https://github.com/JonOfScience/etym_tree_python/wiki/SettingsIOService-Class)
 
 #### IO Classes
 
