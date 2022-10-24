@@ -15,6 +15,6 @@ class Project{
  +store()
 }
 ```
-## SettingsIOService Tests: SIO (./tests/test_settings_io_service.py)
+## Project Tests: PRJ (./tests/test_project.py)
 
-### SettingsIOService - Instantiation Tests - SIO-IST
+### Project - Instantiation Tests - PRJ-IST
