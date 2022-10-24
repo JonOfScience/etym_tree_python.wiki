@@ -18,3 +18,7 @@ class Project{
 ## Project Tests: PRJ (./tests/test_project.py)
 
 ### Project - Instantiation Tests - PRJ-IST
+
+| Label | Path | Description | Include? | Complete
+|-|-|-|-|-|
+| PRJ-IST-00 | Happy | Instantiates empty | ✔️ | ❌ 
