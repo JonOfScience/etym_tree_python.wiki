@@ -25,3 +25,5 @@ class Project{
 | PRJ-IST-01 | Happy | Empty instantiation adds default name | ✔️ | ✔️
 | PRJ-IST-02 | Happy | Empty instantiation adds default output filename | ✔️ | ✔️
 | PRJ-IST-03 | Happy | Empty instantiation adds blank Lexicon | ✔️ | ✔️
+| PRJ-IST-04 | Happy | Instantiates using parameterised Settings | ✔️ | ✔️
+| PRJ-IST-05 | Happy | Populated instantiation imports project name | ✔️ | ✔️
