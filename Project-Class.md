@@ -7,9 +7,10 @@
 
 ```mermaid
 classDiagram
-class SettingsIOService{
- +import_config(file_id: str) Any
- +export_config(file_id: str, settings_data: dict)
+class Project{
+ +list_lexicons()
+ +find_lexicon_by_id()
+ +store()
 }
 ```
 ## SettingsIOService Tests: SIO (./tests/test_settings_io_service.py)
