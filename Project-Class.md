@@ -8,8 +8,10 @@
 ```mermaid
 classDiagram
 class Project{
- +list_lexicons()
- +find_lexicon_by_id()
+ +name
+ +filename
+ +list_lexicons() list[Lexicon]
+ +find_lexicon_by_id(identifier: str) Lexicon
  +store()
 }
 ```
