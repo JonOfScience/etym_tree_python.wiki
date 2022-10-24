@@ -13,7 +13,7 @@ This is the documentation page for the etym_tree_python project.
 * Lexicon
 * [Word](https://github.com/JonOfScience/etym_tree_python/wiki/Classes:-Word)
 
-#### Service Layer Classes
+#### IO Service Layer Classes
 
 * LexiconIOService
 * [SettingsIOService](https://github.com/JonOfScience/etym_tree_python/wiki/SettingsIOService-Class)
